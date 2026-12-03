@@ -1,7 +1,7 @@
 # 0skater0's Anno 117 Mod Collection
 
 Check out the collection of Anno 117 mods I've created! <br>
-For a list of my GUID range and all the GUIDs I've used, click [here](https://github.com/0skater0/Anno-117-Mod-Collection/blob/main/GUIDs.md#guid-range---community-guid-range---github).
+For a list of my GUID range and all the GUIDs I've used, click [here](https://github.com/0skater0/Anno-117-Mod-Collection/blob/master/GUIDs.md#guid-range---community-guid-range---github).
 
 ## How to use my Mods
 
@@ -16,7 +16,8 @@ For a list of my GUID range and all the GUIDs I've used, click [here](https://gi
 ## Feedback and Support
 
 If you encounter any issues or have suggestions for improvements, please create a new issue [here](https://github.com/0skater0/Anno-117-Mod-Collection/issues). <br>
-Anno Mod Discord: https://discord.gg/SeMwqsu9wK
+Anno Mod Discord: https://discord.gg/SeMwqsu9wK <br>
+Before you open an issue or a pull request, please read [CONTRIBUTING.md](CONTRIBUTING.md). AI help is fine if you say so and check the result.
 
 ## License
 
