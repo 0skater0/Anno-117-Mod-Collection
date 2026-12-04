@@ -4,7 +4,7 @@ Thanks for your interest in my Anno 117 mods. This document covers how to set up
 
 ## Code of Conduct
 
-Everyone taking part in this project is expected to follow the [Code of Conduct](https://github.com/0skater0/.github/blob/main/CODE_OF_CONDUCT.md).
+Everyone taking part in this project is expected to follow the [Code of Conduct](https://github.com/0skater0/.github/blob/master/CODE_OF_CONDUCT.md).
 
 ## Ways to contribute
 
@@ -91,7 +91,7 @@ Write issues, pull request descriptions and replies to review comments yourself.
 
 ## Security
 
-Please don't report security problems in a public issue. Use GitHub's private vulnerability reporting on the repository's **Security** tab. The general policy is in the [security policy](https://github.com/0skater0/.github/blob/main/SECURITY.md).
+Please don't report security problems in a public issue. Use GitHub's private vulnerability reporting on the repository's **Security** tab. The general policy is in the [security policy](https://github.com/0skater0/.github/blob/master/SECURITY.md).
 
 ## License
 
