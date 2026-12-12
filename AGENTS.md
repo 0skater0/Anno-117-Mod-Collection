@@ -22,7 +22,7 @@ There is no build, linter or automated test. Changes are tested in game: put the
 ## Do not
 
 - Use GUIDs outside `1742500000` to `1742599999`, and never take one from another author's range. If a change needs new GUIDs, ask in an issue first. Record every GUID you use in `GUIDs.md`.
-- Change the major number of `Version` in `modinfo.json`. Fixes raise the patch number and features the minor number. Suggest the bump in the PR, the maintainer applies it.
+- Change the major number of `Version` in `modinfo.json`. Fixes raise the patch number and features the minor number. Suggest the bump in the PR, the maintainer applies it. A version change also adds its `## <version>` section to the mod's `CHANGELOG.md`.
 - Touch more than one mod in a PR, or rename a mod folder or `ModID`.
 
 ## Before opening a PR
