@@ -1,0 +1,28 @@
+<ModOps>
+    <!-- Irrigation canals of the expansion region only: their water source (153010), its capacity research buff (155050),
+         the irrigation config (149721) and the canal mesh graph (153008). Albion's drainage stays untouched.
+         Every value comes from a slider in modinfo.json "Options". -->
+
+    <!-- Base pipe capacity of the canal water source - default 75 -->
+    <ModOp Merge="@153010/IrrigationSource/PipeFillCapacity">
+        <ModValue Insert="$basecapacity" />
+    </ModOp>
+
+    <!-- Capacity bonus of the canal capacity research - default 5 -->
+    <ModOp Merge="@155050/IrrigationUpgrade/PipeCapacityUpgrade/Value">
+        <ModValue Insert="$researchbonus" />
+    </ModOp>
+
+    <!-- Tiles an irrigation canal waters on each side - default 8 -->
+    <ModOp Merge="@149721/IrrigationConfig/IrrigationTiles/IrrigationTileDefinitions/Source_Canal/SourceSpreadMin">
+        <ModValue Insert="$irrigationwidth" />
+    </ModOp>
+    <ModOp Merge="@149721/IrrigationConfig/IrrigationTiles/IrrigationTileDefinitions/Source_Canal/SourceSpreadMax">
+        <ModValue Insert="$irrigationwidth" />
+    </ModOp>
+
+    <!-- Canal maintenance per 10 tiles - default 0.4 -->
+    <ModOp Merge="@153008/MeshGraphStyle/MaintenancePerUnitLength">
+        <ModValue Insert="$canalmaintenance" />
+    </ModOp>
+</ModOps>

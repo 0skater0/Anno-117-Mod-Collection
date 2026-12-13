@@ -1290,19 +1290,11 @@
     <!-- Channel drain width - default 8 -->
     <Group>
         <ModOp Type="replace" GUID="8789"
-               Path="/Values/IrrigationConfig/IrrigationTiles/IrrigationTileDefinitions/Source_Marsh_Canal/SourceSpreadMin">
+               Path="/Values/IrrigationConfig/IrrigationTiles/IrrigationTileDefinitions/Source_Canal/SourceSpreadMin">
             <SourceSpreadMin>12</SourceSpreadMin>
         </ModOp>
         <ModOp Type="replace" GUID="8789"
-               Path="/Values/IrrigationConfig/IrrigationTiles/IrrigationTileDefinitions/Source_Marsh_Canal/SourceSpreadMax">
-            <SourceSpreadMax>12</SourceSpreadMax>
-        </ModOp>
-        <ModOp Type="replace" GUID="8789"
-               Path="/Values/IrrigationConfig/IrrigationTiles/IrrigationTileDefinitions/Source_Marsh_Range/SourceSpreadMin">
-            <SourceSpreadMin>12</SourceSpreadMin>
-        </ModOp>
-        <ModOp Type="replace" GUID="8789"
-               Path="/Values/IrrigationConfig/IrrigationTiles/IrrigationTileDefinitions/Source_Marsh_Range/SourceSpreadMax">
+               Path="/Values/IrrigationConfig/IrrigationTiles/IrrigationTileDefinitions/Source_Canal/SourceSpreadMax">
             <SourceSpreadMax>12</SourceSpreadMax>
         </ModOp>
     </Group>

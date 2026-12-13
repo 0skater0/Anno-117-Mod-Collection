@@ -1,34 +1,32 @@
 <ModOps>
-    <!-- Base pipe capacity - default 75 -->
-    <ModOp Type="replace" Path="//Asset[Values/Standard/GUID='9035']/Values/IrrigationSource/PipeFillCapacity">
-        <PipeFillCapacity>100</PipeFillCapacity>
+    <!-- Albion only: the Sluice Gate (9035), its research buffs and the Celtic irrigation config (8789).
+         Every value comes from a slider in modinfo.json "Options". -->
+
+    <!-- Base pipe capacity of the Sluice Gate - default 75 -->
+    <ModOp Merge="@9035/IrrigationSource/PipeFillCapacity">
+        <ModValue Insert="$basecapacity" />
     </ModOp>
-    <!-- Upgrade pipe capacity bonus - default 80 -->
-    <ModOp Type="replace"
-           Path="//Asset[Values/Standard/GUID='29210']/Values/IrrigationUpgrade/PipeCapacityUpgrade/Value">
-        <Value>150</Value>
+
+    <!-- Capacity bonus of the first drainage capacity research - default 80 -->
+    <ModOp Merge="@29210/IrrigationUpgrade/PipeCapacityUpgrade/Value">
+        <ModValue Insert="$researchbonus1" />
     </ModOp>
-    <!-- Maintenance cost per 10 tiles - default 0.4 -->
-    <ModOp Type="replace" Path="//Asset[Values/Standard/GUID='31120']/Values/MeshGraphStyle/MaintenancePerUnitLength">
-        <MaintenancePerUnitLength>0.4</MaintenancePerUnitLength>
+
+    <!-- Capacity bonus of the second drainage capacity research - default 50 -->
+    <ModOp Merge="@29252/IrrigationUpgrade/PipeCapacityUpgrade/Value">
+        <ModValue Insert="$researchbonus2" />
     </ModOp>
-    <!-- Channel drain width - default 8 -->
-    <Group>
-        <ModOp Type="replace" GUID="8789"
-               Path="/Values/IrrigationConfig/IrrigationTiles/IrrigationTileDefinitions/Source_Marsh_Canal/SourceSpreadMin">
-            <SourceSpreadMin>12</SourceSpreadMin>
-        </ModOp>
-        <ModOp Type="replace" GUID="8789"
-               Path="/Values/IrrigationConfig/IrrigationTiles/IrrigationTileDefinitions/Source_Marsh_Canal/SourceSpreadMax">
-            <SourceSpreadMax>12</SourceSpreadMax>
-        </ModOp>
-        <ModOp Type="replace" GUID="8789"
-               Path="/Values/IrrigationConfig/IrrigationTiles/IrrigationTileDefinitions/Source_Marsh_Range/SourceSpreadMin">
-            <SourceSpreadMin>12</SourceSpreadMin>
-        </ModOp>
-        <ModOp Type="replace" GUID="8789"
-               Path="/Values/IrrigationConfig/IrrigationTiles/IrrigationTileDefinitions/Source_Marsh_Range/SourceSpreadMax">
-            <SourceSpreadMax>12</SourceSpreadMax>
-        </ModOp>
-    </Group>
+
+    <!-- Tiles a drainage canal dries out on each side - default 8 -->
+    <ModOp Merge="@8789/IrrigationConfig/IrrigationTiles/IrrigationTileDefinitions/Source_Canal/SourceSpreadMin">
+        <ModValue Insert="$drainwidth" />
+    </ModOp>
+    <ModOp Merge="@8789/IrrigationConfig/IrrigationTiles/IrrigationTileDefinitions/Source_Canal/SourceSpreadMax">
+        <ModValue Insert="$drainwidth" />
+    </ModOp>
+
+    <!-- Canal maintenance per 10 tiles - default 0.4 -->
+    <ModOp Merge="@31120/MeshGraphStyle/MaintenancePerUnitLength">
+        <ModValue Insert="$canalmaintenance" />
+    </ModOp>
 </ModOps>

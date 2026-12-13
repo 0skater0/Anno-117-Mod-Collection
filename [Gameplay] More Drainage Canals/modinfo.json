@@ -1,5 +1,5 @@
 {
-  "Version": "1.1.0",
+  "Version": "1.2.0",
   "Anno": 8,
   "ModID": "moredrainagecanals",
   "Difficulty": "easier",
@@ -14,7 +14,44 @@
     "Optional": [],
     "LoadAfter": [],
     "Deprecate": [],
-    "Incompatible": []
+    "Incompatible": [ "researchtreeexpanded", "researchtreeexpanded-sluicegate" ]
+  },
+  "Options": {
+    "basecapacity": {
+      "label": "Sluice Gate base capacity",
+      "type": "slider",
+      "default": "100",
+      "values": [ "75", "300", "5" ],
+      "labels": [ "Canal tiles one Sluice Gate can supply (vanilla: 75)" ]
+    },
+    "researchbonus1": {
+      "label": "First drainage capacity research",
+      "type": "slider",
+      "default": "150",
+      "values": [ "80", "400", "10" ],
+      "labels": [ "Extra canal tiles per Sluice Gate from the first capacity research (vanilla: 80)" ]
+    },
+    "researchbonus2": {
+      "label": "Second drainage capacity research",
+      "type": "slider",
+      "default": "75",
+      "values": [ "50", "300", "5" ],
+      "labels": [ "Extra canal tiles per Sluice Gate from the second capacity research (vanilla: 50)" ]
+    },
+    "drainwidth": {
+      "label": "Drain width",
+      "type": "slider",
+      "default": "12",
+      "values": [ "8", "20", "1" ],
+      "labels": [ "Tiles a drainage canal dries out on each side (vanilla: 8)" ]
+    },
+    "canalmaintenance": {
+      "label": "Canal maintenance",
+      "type": "slider",
+      "default": "0.4",
+      "values": [ "0", "0.4", "0.05" ],
+      "labels": [ "Maintenance per 10 tiles of drainage canal (vanilla: 0.4)" ]
+    }
   },
   "Category": {
     "Chinese": "Gameplay",
@@ -44,18 +81,18 @@
     "Portuguese": "Mais canais de drenagem"
   },
   "Description": {
-    "Chinese": "此模組提高了在阿爾比恩中，每個水閘可支援的排水渠道數量。",
-    "English": "This mod increases how many drainage channels each Sluice Gate in Albion can support.",
-    "French": "Ce mod augmente le nombre de canaux de drainage qu’une porte-écluse peut supporter dans Albion.",
-    "German": "Diese Mod erhöht in Albion die Anzahl der Entwässerungskanäle, die ein Schleusentor unterstützen kann.",
-    "Italian": "Questa mod aumenta il numero di canali di drenaggio che ogni chiusa può supportare in Albion.",
-    "Japanese": "このMODは、アルビオンの各スルースゲートが対応できる排水チャネル数を増やします。",
-    "Korean": "이 모드는 알비온에서 각 수문이 지원할 수 있는 배수 채널 수를 증가시킵니다.",
-    "Polish": "Mod zwiększa liczbę kanałów drenażowych, które jedna śluza może obsłużyć w Albionie.",
-    "Russian": "Мод увеличивает количество дренажных каналов, которые один шлюз может поддерживать в Альбионе.",
-    "Spanish": "Este mod aumenta la cantidad de canales de drenaje que puede soportar cada compuerta de esclusa en Albion.",
-    "Taiwanese": "此模組提高了在阿比昂中，每個水閘可支援的排水渠道數量。",
-    "Portuguese": "Este mod aumenta a quantidade de canais de drenagem que cada comporta pode suportar em Albion."
+    "Chinese": "此模組強化了阿爾比恩的排水：每個水閘可支援更多排水渠道，排水容量研究提供更多加成，渠道排水範圍更寬。所有數值（包括渠道維護費）都可在模組選項中調整。",
+    "English": "This mod strengthens Albion's drainage: each Sluice Gate supports more drainage channels, the drainage capacity researches give more, and the channels drain a wider area. All values, including canal maintenance, can be adjusted in the mod options.",
+    "French": "Ce mod renforce le drainage d’Albion : chaque porte-écluse supporte plus de canaux de drainage, les recherches de capacité de drainage rapportent davantage et les canaux drainent une zone plus large. Toutes les valeurs, y compris l’entretien des canaux, sont réglables dans les options du mod.",
+    "German": "Diese Mod stärkt die Entwässerung in Albion: Jedes Schleusentor unterstützt mehr Entwässerungskanäle, die Forschungen zur Entwässerungskapazität bringen mehr, und die Kanäle entwässern eine breitere Fläche. Alle Werte, auch der Unterhalt der Kanäle, lassen sich in den Mod-Optionen einstellen.",
+    "Italian": "Questa mod potenzia il drenaggio di Albion: ogni chiusa supporta più canali di drenaggio, le ricerche sulla capacità di drenaggio danno di più e i canali drenano un’area più ampia. Tutti i valori, compresa la manutenzione dei canali, sono regolabili nelle opzioni della mod.",
+    "Japanese": "このMODはアルビオンの排水を強化します。各スルースゲートが対応できる排水チャネルが増え、排水容量の研究効果が上がり、チャネルはより広い範囲を排水します。水路の維持費を含むすべての値はMODオプションで調整できます。",
+    "Korean": "이 모드는 알비온의 배수를 강화합니다. 각 수문이 더 많은 배수 채널을 지원하고, 배수 용량 연구의 효과가 커지며, 채널이 더 넓은 범위를 배수합니다. 수로 유지비를 포함한 모든 값은 모드 옵션에서 조정할 수 있습니다.",
+    "Polish": "Mod wzmacnia drenaż w Albionie: każda śluza obsługuje więcej kanałów drenażowych, badania pojemności drenażu dają więcej, a kanały osuszają szerszy obszar. Wszystkie wartości, także koszt utrzymania kanałów, można ustawić w opcjach moda.",
+    "Russian": "Мод усиливает дренаж в Альбионе: каждый шлюз поддерживает больше дренажных каналов, исследования дренажной ёмкости дают больше, а каналы осушают более широкую полосу. Все значения, включая содержание каналов, настраиваются в параметрах мода.",
+    "Spanish": "Este mod refuerza el drenaje de Albion: cada compuerta de esclusa soporta más canales de drenaje, las investigaciones de capacidad de drenaje dan más y los canales drenan un área más ancha. Todos los valores, incluido el mantenimiento de los canales, se pueden ajustar en las opciones del mod.",
+    "Taiwanese": "此模組強化了阿比昂的排水：每個水閘可支援更多排水渠道，排水容量研究提供更多加成，渠道排水範圍更寬。所有數值（包括渠道維護費）都可在模組選項中調整。",
+    "Portuguese": "Este mod reforça a drenagem de Albion: cada comporta suporta mais canais de drenagem, as pesquisas de capacidade de drenagem rendem mais e os canais drenam uma área mais larga. Todos os valores, incluindo a manutenção dos canais, podem ser ajustados nas opções do mod."
   },
   "KnownIssues": [
     {

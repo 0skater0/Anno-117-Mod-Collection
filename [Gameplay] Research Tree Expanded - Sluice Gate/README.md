@@ -19,7 +19,7 @@ You can manually tweak the strength of the research bonuses and the base width b
 - **Research‑based maintenance reduction on Sluice Gates (per upgrade):**  
   `Values/MaintenanceUpgrade/MaintenanceFactorUpgrade/Value`
 
-- **Drainage width (global base spread, same paths as in “More Drainage Canals”):**  
+- **Drainage width (global base spread):**  
   `Values/IrrigationConfig/.../SourceSpreadMin`  
   `Values/IrrigationConfig/.../SourceSpreadMax`
 
@@ -79,7 +79,7 @@ In der `assets.xml` dieser Mod können die Stärke der Forschungsboni und der Ba
 - **Wartungskosten‑Reduktion am Schleusentor durch Forschung (pro Upgrade):**  
   `Values/MaintenanceUpgrade/MaintenanceFactorUpgrade/Value`
 
-- **Entwässerungsbreite (globale Basis‑Reichweite, wie bei „More Drainage Canals“):**  
+- **Entwässerungsbreite (globale Basis‑Reichweite):**  
   `Values/IrrigationConfig/.../SourceSpreadMin`  
   `Values/IrrigationConfig/.../SourceSpreadMax`
 

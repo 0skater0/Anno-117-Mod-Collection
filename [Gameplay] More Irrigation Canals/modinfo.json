@@ -1,0 +1,109 @@
+{
+  "Version": "1.0.0",
+  "Anno": 8,
+  "ModID": "moreirrigationcanals",
+  "Difficulty": "easier",
+  "GameSetup": {
+    "RequiresNewGame": false,
+    "SafeToRemove": true,
+    "Multiplayer": true,
+    "Campaign": true
+  },
+  "Dependencies": {
+    "Require": [],
+    "Optional": [],
+    "LoadAfter": [],
+    "Deprecate": [],
+    "Incompatible": []
+  },
+  "Options": {
+    "basecapacity": {
+      "label": "Canal water source base capacity",
+      "type": "slider",
+      "default": "100",
+      "values": [ "75", "300", "5" ],
+      "labels": [ "Canal tiles one canal water source can supply (vanilla: 75)" ]
+    },
+    "researchbonus": {
+      "label": "Canal capacity research",
+      "type": "slider",
+      "default": "10",
+      "values": [ "5", "100", "5" ],
+      "labels": [ "Extra canal tiles per water source from the canal capacity research (vanilla: 5)" ]
+    },
+    "irrigationwidth": {
+      "label": "Irrigation width",
+      "type": "slider",
+      "default": "12",
+      "values": [ "8", "20", "1" ],
+      "labels": [ "Tiles an irrigation canal waters on each side (vanilla: 8)" ]
+    },
+    "canalmaintenance": {
+      "label": "Canal maintenance",
+      "type": "slider",
+      "default": "0.4",
+      "values": [ "0", "0.4", "0.05" ],
+      "labels": [ "Maintenance per 10 tiles of irrigation canal (vanilla: 0.4)" ]
+    }
+  },
+  "Category": {
+    "Chinese": "Gameplay",
+    "English": "Gameplay",
+    "French": "Gameplay",
+    "German": "Gameplay",
+    "Italian": "Gameplay",
+    "Japanese": "Gameplay",
+    "Korean": "Gameplay",
+    "Polish": "Gameplay",
+    "Russian": "Gameplay",
+    "Spanish": "Gameplay",
+    "Taiwanese": "Gameplay"
+  },
+  "ModName": {
+    "Chinese": "更多灌溉渠道",
+    "English": "More Irrigation Canals",
+    "French": "Plus de canaux d’irrigation",
+    "German": "Mehr Bewässerungskanäle",
+    "Italian": "Più canali di irrigazione",
+    "Japanese": "灌漑用水路拡張",
+    "Korean": "관개 수로 증가",
+    "Polish": "Więcej kanałów nawadniających",
+    "Russian": "Больше оросительных каналов",
+    "Spanish": "Más canales de riego",
+    "Taiwanese": "更多灌溉渠道",
+    "Portuguese": "Mais canais de irrigação"
+  },
+  "Description": {
+    "Chinese": "此模組提高了每個水源可供應的灌溉渠道數量，並擴大了渠道的灌溉範圍。阿爾比恩的排水不受影響。",
+    "English": "This mod increases how many irrigation canal tiles each canal water source can supply and how wide the canals water the land. Albion's drainage is not changed.",
+    "French": "Ce mod augmente le nombre de cases de canal d’irrigation que chaque source d’eau peut alimenter et la largeur de terrain irriguée par les canaux. Le drainage d’Albion n’est pas modifié.",
+    "German": "Diese Mod erhöht, wie viele Bewässerungskanalfelder eine Kanal-Wasserquelle versorgen kann und wie breit die Kanäle das Land bewässern. Die Entwässerung in Albion bleibt unverändert.",
+    "Italian": "Questa mod aumenta il numero di caselle di canale di irrigazione che ogni fonte d’acqua può alimentare e la larghezza del terreno irrigato dai canali. Il drenaggio di Albion non cambia.",
+    "Japanese": "このMODは、各水源が供給できる灌漑用水路のタイル数と、用水路が潤す範囲の幅を増やします。アルビオンの排水は変更されません。",
+    "Korean": "이 모드는 각 수원이 공급할 수 있는 관개 수로 타일 수와 수로가 물을 대는 범위를 늘립니다. 알비온의 배수는 변경되지 않습니다.",
+    "Polish": "Mod zwiększa liczbę pól kanału nawadniającego, które może zasilić jedno źródło wody, oraz szerokość nawadnianego terenu. Drenaż w Albionie się nie zmienia.",
+    "Russian": "Мод увеличивает количество клеток оросительного канала, которые может снабжать один источник воды, и ширину орошаемой полосы. Дренаж в Альбионе не меняется.",
+    "Spanish": "Este mod aumenta cuántas casillas de canal de riego puede abastecer cada fuente de agua y el ancho de tierra que riegan los canales. El drenaje de Albion no cambia.",
+    "Taiwanese": "此模組提高了每個水源可供應的灌溉渠道數量，並擴大了渠道的灌溉範圍。阿比昂的排水不受影響。",
+    "Portuguese": "Este mod aumenta quantas casas de canal de irrigação cada fonte de água pode abastecer e a largura de terra que os canais irrigam. A drenagem de Albion não muda."
+  },
+  "KnownIssues": [
+    {
+      "Chinese": null,
+      "English": null,
+      "French": null,
+      "German": null,
+      "Italian": null,
+      "Japanese": null,
+      "Korean": null,
+      "Polish": null,
+      "Russian": null,
+      "Spanish": null,
+      "Taiwanese": null
+    }
+  ],
+  "DLCDependencies": [],
+  "CreatorName": "0skater0",
+  "CreatorContact": "",
+  "Image": null
+}
