@@ -20,7 +20,7 @@ This mod changes the irrigation canals of the DLC that adds them. Without that D
 
 ## Settings
 
-Open **Mods** in the game's main menu, select **More Irrigation Canals** and move the sliders. The changes apply after a restart of the game. Mod managers that support mod options can set the same values.
+Change the values with the [Anno 117 Mod Manager](https://github.com/Taludas/Anno-117-Mod-Manager) in the **Tweaking** tab. They apply at the next game start.
 
 ## How to Install
 
@@ -58,7 +58,7 @@ Die Mod ändert die Bewässerungskanäle des DLCs, das sie mitbringt. Ohne diese
 
 ## Einstellungen
 
-Im Hauptmenü des Spiels **Mods** öffnen, **Mehr Bewässerungskanäle** auswählen und die Regler verschieben. Die Änderungen wirken nach einem Neustart des Spiels. Mod-Manager mit Unterstützung für Mod-Optionen können dieselben Werte setzen.
+Die Werte lassen sich mit dem [Anno 117 Mod Manager](https://github.com/Taludas/Anno-117-Mod-Manager) im Reiter **Tweaking** ändern. Sie wirken beim nächsten Spielstart.
 
 ## Installation
 
